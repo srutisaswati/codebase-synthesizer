@@ -1,0 +1,434 @@
+[
+  {
+    "question": "how to set up locally",
+    "detected_intent": "setup",
+    "top_files": [
+      "QueueLess-main/README.md",
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueless/asgi.py",
+      "QueueLess-main/queueless/queueless/wsgi.py",
+      "QueueLess-main/queueless/manage.py"
+    ],
+    "answer": "This is a Django project. The standard local flow is to install Python dependencies, apply migrations if needed, and start the development server with `python manage.py runserver`. If a requirements.txt or pyproject.toml file is missing, the exact install command is not fully confirmed.",
+    "citations": [
+      {
+        "chunk_id": 409,
+        "file_path": "QueueLess-main/README.md",
+        "start_line": 1,
+        "end_line": 48,
+        "symbol_name": null,
+        "score": 0.6488068091869355
+      },
+      {
+        "chunk_id": 417,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 1,
+        "end_line": 123,
+        "symbol_name": null,
+        "score": 0.553131697177887
+      },
+      {
+        "chunk_id": 420,
+        "file_path": "QueueLess-main/queueless/queueless/asgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.5289587652683259
+      },
+      {
+        "chunk_id": 415,
+        "file_path": "QueueLess-main/queueless/queueless/wsgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.5285476422309876
+      },
+      {
+        "chunk_id": 411,
+        "file_path": "QueueLess-main/queueless/manage.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.5070066440105438
+      }
+    ]
+  },
+  {
+    "question": "how to run it locally",
+    "detected_intent": "setup",
+    "top_files": [
+      "QueueLess-main/README.md",
+      "QueueLess-main/queueless/manage.py",
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueless/wsgi.py",
+      "QueueLess-main/queueless/queueless/asgi.py"
+    ],
+    "answer": "This is a Django project. The standard local flow is to install Python dependencies, apply migrations if needed, and start the development server with `python manage.py runserver`. If a requirements.txt or pyproject.toml file is missing, the exact install command is not fully confirmed.",
+    "citations": [
+      {
+        "chunk_id": 409,
+        "file_path": "QueueLess-main/README.md",
+        "start_line": 1,
+        "end_line": 48,
+        "symbol_name": null,
+        "score": 1.0405099737644197
+      },
+      {
+        "chunk_id": 411,
+        "file_path": "QueueLess-main/queueless/manage.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.9201396751403809
+      },
+      {
+        "chunk_id": 417,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 1,
+        "end_line": 123,
+        "symbol_name": null,
+        "score": 0.8885851836204528
+      },
+      {
+        "chunk_id": 415,
+        "file_path": "QueueLess-main/queueless/queueless/wsgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.8631072092056274
+      },
+      {
+        "chunk_id": 420,
+        "file_path": "QueueLess-main/queueless/queueless/asgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.8615186858177185
+      }
+    ]
+  },
+  {
+    "question": "guide me how to do it on my laptop",
+    "detected_intent": "general",
+    "top_files": [
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueapp/urls.py",
+      "QueueLess-main/queueless/queueless/urls.py",
+      "QueueLess-main/queueless/queueapp/views.py",
+      "QueueLess-main/queueless/queueapp/tests.py"
+    ],
+    "answer": "Validator',\n},\n{\n'NAME': 'django.contrib.auth.password_validation",
+    "citations": [
+      {
+        "chunk_id": 419,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 81,
+        "end_line": 123,
+        "symbol_name": null,
+        "score": 0.5007560241222382
+      },
+      {
+        "chunk_id": 426,
+        "file_path": "QueueLess-main/queueless/queueapp/urls.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.4667767882347107
+      },
+      {
+        "chunk_id": 414,
+        "file_path": "QueueLess-main/queueless/queueless/urls.py",
+        "start_line": 1,
+        "end_line": 23,
+        "symbol_name": null,
+        "score": 0.4654028117656708
+      },
+      {
+        "chunk_id": 438,
+        "file_path": "QueueLess-main/queueless/queueapp/views.py",
+        "start_line": 237,
+        "end_line": 251,
+        "symbol_name": "register",
+        "score": 0.4642886817455292
+      },
+      {
+        "chunk_id": 435,
+        "file_path": "QueueLess-main/queueless/queueapp/tests.py",
+        "start_line": 1,
+        "end_line": 3,
+        "symbol_name": null,
+        "score": 0.4635419249534607
+      }
+    ]
+  },
+  {
+    "question": "how to do it on my laptop",
+    "detected_intent": "general",
+    "top_files": [
+      "QueueLess-main/README.md",
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueapp/views.py",
+      "QueueLess-main/queueless/queueapp/urls.py",
+      "QueueLess-main/queueless/manage.py"
+    ],
+    "answer": "Status Updates\n- View History of Tokens Generated\n- Admin Panel for Managing Users",
+    "citations": [
+      {
+        "chunk_id": 410,
+        "file_path": "QueueLess-main/README.md",
+        "start_line": 1,
+        "end_line": 48,
+        "symbol_name": null,
+        "score": 0.6943983721733094
+      },
+      {
+        "chunk_id": 419,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 81,
+        "end_line": 123,
+        "symbol_name": null,
+        "score": 0.4988540101051331
+      },
+      {
+        "chunk_id": 438,
+        "file_path": "QueueLess-main/queueless/queueapp/views.py",
+        "start_line": 237,
+        "end_line": 251,
+        "symbol_name": "register",
+        "score": 0.4836680591106415
+      },
+      {
+        "chunk_id": 426,
+        "file_path": "QueueLess-main/queueless/queueapp/urls.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.4757009744644165
+      },
+      {
+        "chunk_id": 412,
+        "file_path": "QueueLess-main/queueless/manage.py",
+        "start_line": 7,
+        "end_line": 18,
+        "symbol_name": "main",
+        "score": 0.47548413276672363
+      }
+    ]
+  },
+  {
+    "question": "what framework is this repository using",
+    "detected_intent": "architecture",
+    "top_files": [
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueless/asgi.py",
+      "QueueLess-main/queueless/queueless/wsgi.py",
+      "QueueLess-main/README.md",
+      "QueueLess-main/queueless/queueapp/admin.py"
+    ],
+    "answer": "This repository looks backend-first and Django-based. I can confirm that from the presence of manage.py, settings.py, urls.py, wsgi.py, and asgi.py, and I do not see strong frontend evidence in the indexed files.",
+    "citations": [
+      {
+        "chunk_id": 417,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 1,
+        "end_line": 123,
+        "symbol_name": null,
+        "score": 0.5646312808990479
+      },
+      {
+        "chunk_id": 420,
+        "file_path": "QueueLess-main/queueless/queueless/asgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.5134632277488709
+      },
+      {
+        "chunk_id": 415,
+        "file_path": "QueueLess-main/queueless/queueless/wsgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.5099530506134033
+      },
+      {
+        "chunk_id": 426,
+        "file_path": "QueueLess-main/queueless/queueapp/urls.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.46134254336357117
+      },
+      {
+        "chunk_id": 409,
+        "file_path": "QueueLess-main/README.md",
+        "start_line": 1,
+        "end_line": 48,
+        "symbol_name": null,
+        "score": 0.4990890908241272
+      }
+    ]
+  },
+  {
+    "question": "where is the entry point",
+    "detected_intent": "entrypoint",
+    "top_files": [
+      "QueueLess-main/queueless/queueapp/urls.py",
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueless/urls.py",
+      "QueueLess-main/queueless/manage.py",
+      "QueueLess-main/queueless/queueapp/views.py"
+    ],
+    "answer": "The Django entry point is `manage.py`, and the project configuration is spread across `settings.py`, `urls.py`, `wsgi.py`, and `asgi.py`. Django starts from `manage.py` and uses the project settings plus URL, WSGI, and ASGI configuration.",
+    "citations": [
+      {
+        "chunk_id": 426,
+        "file_path": "QueueLess-main/queueless/queueapp/urls.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.8212865948677063
+      },
+      {
+        "chunk_id": 418,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 1,
+        "end_line": 120,
+        "symbol_name": null,
+        "score": 0.8143435168266296
+      },
+      {
+        "chunk_id": 414,
+        "file_path": "QueueLess-main/queueless/queueless/urls.py",
+        "start_line": 1,
+        "end_line": 23,
+        "symbol_name": null,
+        "score": 0.7991715121269226
+      },
+      {
+        "chunk_id": 411,
+        "file_path": "QueueLess-main/queueless/manage.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.7697764694690704
+      },
+      {
+        "chunk_id": 436,
+        "file_path": "QueueLess-main/queueless/queueapp/views.py",
+        "start_line": 1,
+        "end_line": 384,
+        "symbol_name": null,
+        "score": 0.485297201871872
+      }
+    ]
+  },
+  {
+    "question": "give me a brief of the project",
+    "detected_intent": "overview",
+    "top_files": [
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/README.md",
+      "QueueLess-main/queueless/queueless/wsgi.py",
+      "QueueLess-main/queueless/queueless/urls.py",
+      "QueueLess-main/queueless/queueless/asgi.py"
+    ],
+    "answer": "Based on the README, QueueLess is a Django-based queue management system that helps reduce waiting time in banks, hospitals, government offices, and service centers. The codebase follows standard Django project patterns with configuration, routing, and server entry points.",
+    "citations": [
+      {
+        "chunk_id": 418,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 1,
+        "end_line": 120,
+        "symbol_name": null,
+        "score": 0.8127657735347749
+      },
+      {
+        "chunk_id": 410,
+        "file_path": "QueueLess-main/README.md",
+        "start_line": 1,
+        "end_line": 48,
+        "symbol_name": null,
+        "score": 0.790573742389679
+      },
+      {
+        "chunk_id": 416,
+        "file_path": "QueueLess-main/queueless/queueless/wsgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.7861326003074647
+      },
+      {
+        "chunk_id": 414,
+        "file_path": "QueueLess-main/queueless/queueless/urls.py",
+        "start_line": 1,
+        "end_line": 23,
+        "symbol_name": null,
+        "score": 0.7828555965423585
+      },
+      {
+        "chunk_id": 421,
+        "file_path": "QueueLess-main/queueless/queueless/asgi.py",
+        "start_line": 1,
+        "end_line": 16,
+        "symbol_name": null,
+        "score": 0.7750670874118806
+      }
+    ]
+  },
+  {
+    "question": "what are migrations",
+    "detected_intent": "concept",
+    "top_files": [
+      "QueueLess-main/queueless/queueapp/migrations/0001_initial.py",
+      "QueueLess-main/queueless/queueapp/migrations/__init__.py",
+      "QueueLess-main/queueless/queueless/settings.py",
+      "QueueLess-main/queueless/queueapp/urls.py",
+      "QueueLess-main/README.md"
+    ],
+    "answer": "Django migrations are versioned database schema changes. They let you evolve models over time and keep the database in sync with code changes. You create them with `python manage.py makemigrations` and apply them with `python manage.py migrate`. In this repo, the migrations live under QueueLess-main/queueless/queueapp/migrations and include the initial schema for the app.",
+    "citations": [
+      {
+        "chunk_id": 448,
+        "file_path": "QueueLess-main/queueless/queueapp/migrations/0001_initial.py",
+        "start_line": 7,
+        "end_line": 33,
+        "symbol_name": "Migration",
+        "score": 0.5104421961307526
+      },
+      {
+        "chunk_id": 449,
+        "file_path": "QueueLess-main/queueless/queueapp/migrations/__init__.py",
+        "start_line": 1,
+        "end_line": 1,
+        "symbol_name": null,
+        "score": 0.4130581307411194
+      },
+      {
+        "chunk_id": 418,
+        "file_path": "QueueLess-main/queueless/queueless/settings.py",
+        "start_line": 1,
+        "end_line": 120,
+        "symbol_name": null,
+        "score": 0.3282614636421204
+      },
+      {
+        "chunk_id": 426,
+        "file_path": "QueueLess-main/queueless/queueapp/urls.py",
+        "start_line": 1,
+        "end_line": 22,
+        "symbol_name": null,
+        "score": 0.3261454105377197
+      },
+      {
+        "chunk_id": 409,
+        "file_path": "QueueLess-main/README.md",
+        "start_line": 1,
+        "end_line": 48,
+        "symbol_name": null,
+        "score": 0.32386934757232666
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "socketPath": "/tmp/mcp-SaJ8YX/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce 68c565c0-411a-421d-8d8c-51e8aa668f6a"
+  },
+  "pid": 12939,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1775805908102,
+  "workspaceFolders": [
+    "/teamspace/studios/this_studio"
+  ],
+  "isTrusted": true
+}

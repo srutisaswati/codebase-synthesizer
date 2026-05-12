@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-bg-primary: #0a0a0a;
+  --color-bg-secondary: #151515;
+  --color-bg-tertiary: #27272a;
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #e4e4e7; /* zinc-200 */
+  --color-text-tertiary: #a1a1aa; /* zinc-400 */
+  --color-text-inverse: #09090b; /* zinc-950 */
+
+  --color-accent-primary: #d4ff59;
+  --color-accent-hover: #c5f045;
+  --color-accent-blue: #38bdf8; /* sky-400 */
+
+  --color-border-subtle: rgba(255, 255, 255, 0.1);
+  --color-border-strong: rgba(255, 255, 255, 0.2);
+}
+
+body {
+  @apply bg-bg-primary text-text-primary font-sans antialiased;
+}
+
+.neon-heading {
+  @apply font-bold tracking-tight leading-[0.9] text-text-primary;
+}
+
+.neon-accent {
+  @apply text-accent-primary;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-accent-primary text-text-inverse font-bold rounded-lg transition-all hover:bg-accent-hover active:scale-95;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-transparent text-text-primary font-bold rounded-lg border border-border-strong transition-all hover:bg-white/5 active:scale-95;
+}
+
+.card-dark {
+  @apply bg-bg-secondary border border-border-subtle rounded-2xl p-6 transition-all hover:border-accent-primary/30;
+}
+
+.glass-dark {
+  @apply bg-black/40 backdrop-blur-xl border border-border-subtle;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-bg-tertiary);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}

@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h3 class="mb-4">Generate Queue Token</h3>
+
+<div class="card shadow p-4" style="max-width:700px;">
+
+<form method="POST">
+{% csrf_token %}
+
+<div class="mb-3">
+<label class="form-label">Your Name</label>
+
+<input type="text"
+name="name"
+class="form-control"
+placeholder="Enter your name"
+required>
+
+</div>
+
+
+<div class="mb-4">
+
+<label class="form-label">Select Service</label>
+
+<select name="service" class="form-select" required>
+
+<option value="" disabled selected>
+Select Service
+</option>
+
+{% for service in services %}
+<option value="{{ service.id }}">
+{{ service.name }}
+</option>
+{% endfor %}
+
+</select>
+
+</div>
+
+
+<button class="btn btn-primary w-100">
+<i class="fa fa-ticket"></i> Generate Token
+</button>
+
+</form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is Django?",
+    "answer_len": 523,
+    "citations": 3,
+    "model_reused": false
+  },
+  {
+    "question": "How do I run this project locally?",
+    "answer_len": 409,
+    "citations": 3,
+    "model_reused": true
+  },
+  {
+    "question": "What framework is this repository using?",
+    "answer_len": 212,
+    "citations": 3,
+    "model_reused": true
+  }
+]

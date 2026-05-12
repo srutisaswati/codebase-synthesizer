@@ -1,0 +1,5 @@
+{
+  "name": "Remix: CodeLens AI",
+  "description": "Intelligent codebase analysis and understanding powered by LLM + RAG.",
+  "requestFramePermissions": []
+}
